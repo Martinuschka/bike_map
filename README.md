@@ -9,8 +9,6 @@ Bike Map is an Android application for measuring vibration and location while a 
   <img src="screenshots/visualization_crop.png" alt="Measurements visualization" width="45%">
 </p>
 
-Add the corresponding screenshot images to the `screenshots/` folder using the filenames above.
-
 ## Related repositories
 
 - The Android application is developed in Android Studio using Kotlin.
