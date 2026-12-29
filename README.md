@@ -4,8 +4,10 @@ Bike Map is an Android application for measuring vibration and location while a 
 
 ## Screenshots
 
-- **App GUI:** ![Bike Map app GUI](screenshots/app_gui_crop.png)
-- **Measurements visualization:** ![Measurements visualization](screenshots/visualization_crop.png)
+<p align="center">
+  <img src="screenshots/app_gui_crop.png" alt="Bike Map app GUI" width="45%">
+  <img src="screenshots/visualization_crop.png" alt="Measurements visualization" width="45%">
+</p>
 
 Add the corresponding screenshot images to the `screenshots/` folder using the filenames above.
 
