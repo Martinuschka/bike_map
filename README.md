@@ -1,11 +1,9 @@
-# bike_map
+# Bike Map
 
-Android app for measuring vibration and location during movement (riding a bicycle)
+Bike Map is an Android application for measuring vibration and location while a bicycle is in motion. The app is designed to investigate road conditions.
 
-meant to investigate the condition of the roads
+## Related repositories
 
-sends data to bike_map_api (Python) on Raspberry Pi or Linux Server
-
-(Android Studio)
-
-(written in Kotlin)
+- The Android application is developed in Android Studio using Kotlin.
+- The measurement data is sent to [bike_map_api](https://github.com/Martinuschka/bike_map_api), a Python API that can run on a Raspberry Pi or a Linux server.
+- The collected data can be explored through [bike_map_visual](https://github.com/Martinuschka/bike_map_visual).
